@@ -101,4 +101,9 @@ public class jsonpath_test {
 		 System.out.println("sum :"+sum);
 	}
 
+	
+	public void minind2() {
+		
+		System.out.println("after first commit");
+	}
 }
